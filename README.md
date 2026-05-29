@@ -1,7 +1,5 @@
 # Introduction
 
-_The link to our paper is not yet available due to pending publication._
-
 This repository provides the core implementation of CRAFT: Cost-Aware Expert Replica Allocation with Fine-Grained
 Layerwise Estimations.
 The code consumes environment configurations together with an input expert-load distribution pickle file (provided in
@@ -100,4 +98,13 @@ Technical Report. arXiv preprint arXiv:2412.19437, 2024.
 
 # BibTeX for CRAFT
 
-_WIP_
+```
+@inproceedings{
+    zhao2026craft,
+    title={{CRAFT}: Fine-Grained Cost-Aware Expert Replication For Efficient Mixture-of-Experts Serving},
+    author={Adrian Zhao and Zhenkun Cai and Zhenyu Song and Lingfan Yu and Haozheng Fan and Jun Wu and Yida Wang and Nandita Vijaykumar},
+    booktitle={Ninth Conference on Machine Learning and Systems},
+    year={2026},
+    url={https://openreview.net/forum?id=zdRvzU9ZCe}
+}
+```
